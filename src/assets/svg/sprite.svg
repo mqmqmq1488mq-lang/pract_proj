@@ -41,4 +41,44 @@
     <use class="header-social-icon--tablet" href="#header-telegram-icon" x="21" y="20.5" width="16" height="13"/>
     <use class="header-social-icon--mobile" href="#header-whatsapp-icon" x="20" y="18" width="18" height="18"/>
   </symbol>
+
+  <symbol id="work-stages-number-1" viewBox="0 0 40 40">
+    <circle cx="20" cy="20" r="20" fill="#621F2A"/>
+    <path d="M21.7203 13.4V26H19.3803V15.362H16.7163V13.4H21.7203Z" fill="white"/>
+  </symbol>
+
+  <symbol id="work-stages-number-2" viewBox="0 0 40 40">
+    <circle cx="20" cy="20" r="19.5" stroke="#373E46"/>
+    <path d="M24.6797 24.02V26H15.3917V24.434L20.3957 19.682C20.9597 19.142 21.3377 18.674 21.5297 18.278C21.7337 17.87 21.8357 17.468 21.8357 17.072C21.8357 16.484 21.6377 16.034 21.2417 15.722C20.8457 15.41 20.2637 15.254 19.4957 15.254C18.2117 15.254 17.2277 15.692 16.5437 16.568L14.9057 15.308C15.3977 14.648 16.0577 14.138 16.8857 13.778C17.7257 13.406 18.6617 13.22 19.6937 13.22C21.0617 13.22 22.1537 13.544 22.9697 14.192C23.7857 14.84 24.1937 15.722 24.1937 16.838C24.1937 17.522 24.0497 18.164 23.7617 18.764C23.4737 19.364 22.9217 20.048 22.1057 20.816L18.7397 24.02H24.6797Z" fill="#373E46"/>
+  </symbol>
+
+  <symbol id="work-stages-number-3" viewBox="0 0 40 40">
+    <circle cx="20" cy="20" r="19.5" stroke="#373E46"/>
+    <path d="M20.9177 18.602C22.0817 18.746 22.9697 19.142 23.5817 19.79C24.1937 20.438 24.4997 21.248 24.4997 22.22C24.4997 22.952 24.3137 23.618 23.9417 24.218C23.5697 24.818 23.0057 25.298 22.2497 25.658C21.5057 26.006 20.5937 26.18 19.5137 26.18C18.6137 26.18 17.7437 26.054 16.9037 25.802C16.0757 25.538 15.3677 25.178 14.7797 24.722L15.7877 22.904C16.2437 23.288 16.7957 23.594 17.4437 23.822C18.1037 24.038 18.7817 24.146 19.4777 24.146C20.3057 24.146 20.9537 23.978 21.4217 23.642C21.9017 23.294 22.1417 22.826 22.1417 22.238C22.1417 21.65 21.9137 21.194 21.4577 20.87C21.0137 20.534 20.3297 20.366 19.4057 20.366H18.2537V18.764L21.1157 15.362H15.3917V13.4H23.9777V14.966L20.9177 18.602Z" fill="#373E46"/>
+  </symbol>
+
+  <symbol id="work-stages-number-4" viewBox="0 0 40 40">
+    <circle cx="20" cy="20" r="19.5" stroke="#373E46"/>
+    <path d="M25.9156 23.138H23.6836V26H21.4156V23.138H14.5036V21.518L20.7136 13.4H23.2156L17.3656 21.158H21.4876V18.62H23.6836V21.158H25.9156V23.138Z" fill="#373E46"/>
+  </symbol>
+
+  <symbol id="work-stages-connector" viewBox="0 0 2 20">
+    <rect width="2" height="20" fill="#373E46"/>
+  </symbol>
+
+  <symbol id="work-stages-connector-horizontal" viewBox="0 0 20 2">
+    <rect width="20" height="2" fill="white"/>
+  </symbol>
+
+  <symbol id="work-stages-connector-mobile" viewBox="0 0 20 2">
+    <rect width="20" height="2" fill="#373E46"/>
+  </symbol>
+
+  <symbol id="work-stages-arrow-prev" viewBox="0 0 42 202">
+    <path d="M41 1.00024L1 101L41 201" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="work-stages-arrow-next" viewBox="0 0 42 202">
+    <path d="M1.00027 1.00024L41.0003 101L1.00027 201" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
 </svg>
